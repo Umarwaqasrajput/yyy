@@ -1,26 +1,100 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #064e3b, #a7f3d0); /* Forest Green to Lime */
+  color: #f0fdf4;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #16a34a, #047857); /* Green gradient */
+  padding: 25px 20px;
+  text-align: center;
+  border-bottom: 3px solid #4ade80;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  border-radius: 0 0 20px 20px;
+}
+
+header h1 {
+  font-size: 36px;
+  color: #f0fdf4;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Navigation */
+nav {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #d1fae5;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  border-bottom: 2px solid #a7f3d0;
+  color: #22c55e;
+}
+
+/* Main Section */
+main {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 34px;
+  color: #bbf7d0;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 18px;
+  color: #ecfdf5;
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+}
+
+/* Button */
+button {
+  background: linear-gradient(90deg, #16a34a, #047857);
+  color: #f0fdf4;
+  font-weight: bold;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #22c55e, #065f46);
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background: #065f46;
+  text-align: center;
+  padding: 20px;
+  border-top: 3px solid #16a34a;
+  margin-top: 50px;
+  color: #d1fae5;
 }
